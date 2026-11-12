@@ -1,15 +1,15 @@
-split=test  n=105  <answer> tag present: 105/105
+split=test  n=659  <answer> tag present: 659/659
 
 NUMERIC                n parsed  AbsRel  MedAE  d<1.25 Pearson | const AbsRel const d<1.25
-camera_distance       15     14    6.44   5.97    0.0%    0.04 |         0.59        40.0%
-distance              15     14   21.86   8.74    7.1%    0.03 |         0.37        66.7%
-vertical_distance     15     14   14.56   2.59    0.0%   -0.05 |         0.43        60.0%
-horizontal_distance   15     14    4.29   3.82    0.0%    0.61 |         0.43        53.3%
-width                 15     15    5.74   0.69    6.7%    0.11 |         0.29        53.3%
+camera_distance      162    150    8.17   6.98    6.7%   -0.03 |         0.44        37.0%
+distance              95     78   17.36   9.03    6.4%    0.07 |         0.59        47.4%
+vertical_distance     42     41    9.94   2.71    2.4%   -0.09 |         0.37        28.6%
+horizontal_distance   93     85   10.43   4.70   10.6%    0.00 |         0.44        54.8%
+width                117    117    3.83   0.78    4.3%   -0.11 |         0.29        47.9%
 
 YES/NO                 n    acc  said yes  GT yes invalid   (chance 50%)
-behind                15  33.3%         6       8       0
-front                 15  46.7%        12       8       0
+behind                75  48.0%        31      38       0
+front                 75  50.7%        63      38       0
 
 AbsRel = mean |pred-gt|/gt;  MedAE = median |pred-gt| (m);  d<1.25 = % within 25% of GT;
 const = always answering the median GT of that type (a model should beat this).
