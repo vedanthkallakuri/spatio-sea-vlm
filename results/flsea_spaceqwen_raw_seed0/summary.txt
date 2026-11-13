@@ -1,0 +1,11 @@
+FORMAT: <answer> tags present in 100/100 responses (no tag / unparseable answer counts as wrong for binary, is excluded for metric)
+
+BINARY (n=50)
+  accuracy:        36.0%  (18/50)
+  no valid answer: 17
+  answered A/B:    3/30   (GT A/B: 25/25; chance = 50%)
+
+METRIC (n=50, parsed=50; GT range 0.69-7.84 m, median 3.01 m)
+                          AbsRel  MedAE(m)  d<1.25  Pearson
+  SpaceQwen                4.083      4.73    8.0%    0.050
+  const=median GT          0.537      1.12   28.0%        -
