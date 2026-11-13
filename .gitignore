@@ -1,1 +1,25 @@
+# macOS
+.DS_Store
+
+# Python and local environments
 __pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local caches, datasets, and model weights
+/.cache/
+/FLSea/
+/datasets/
+/checkpoints/
+*.safetensors
+*.gguf
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# SpaceQwen smoke-test output
+/results/flsea_spaceqwen_smoke/
