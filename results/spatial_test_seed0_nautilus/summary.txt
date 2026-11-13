@@ -1,0 +1,23 @@
+model=NAUTILUS (H-EmbodVis/Nautilus-qwen-instruct-7b, Qwen2.5-VL-7B based)  greedy decoding, max_new_tokens=512
+questions: EXACTLY the 659 questions in spatial_test_seed0/results.jsonl (same ids, images, boxes, prompts,
+marked images; repo commit b3eb94e) -> directly comparable to spatial_test_seed0/summary.txt (Qwen2.5-VL-3B).
+NOTE: NAUTILUS ignored the <think>/<answer> format on every question and replied tersely
+("1.0", "10", "Yes.", "Far"). pred was parsed from the raw response; answer_text is None for all rows.
+"Far"/"Far away" (no number) counts as unparsed (60 numeric questions). It answered "yes" to all 150 yes/no questions.
+Marked images are not committed here: they are the same files as spatial_test_seed0/marked/ (same names).
+
+split=test  n=659  <answer> tag present: 0/659
+
+NUMERIC                n parsed  AbsRel  MedAE  d<1.25 Pearson | const AbsRel const d<1.25
+camera_distance      162    107    3.00   7.00    9.3%    0.07 |         0.44        37.0%
+distance              95     91    8.00   7.58   19.8%    0.03 |         0.59        47.4%
+vertical_distance     42     41   11.19   0.78    2.4%   -0.04 |         0.37        28.6%
+horizontal_distance   93     93    4.80   1.14   20.4%    0.12 |         0.44        54.8%
+width                117    117    1.35   0.21    4.3%    0.52 |         0.29        47.9%
+
+YES/NO                 n    acc  said yes  GT yes invalid   (chance 50%)
+behind                75  50.7%        75      38       0
+front                 75  50.7%        75      38       0
+
+AbsRel = mean |pred-gt|/gt;  MedAE = median |pred-gt| (m);  d<1.25 = % within 25% of GT;
+const = always answering the median GT of that type (a model should beat this).
