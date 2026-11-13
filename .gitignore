@@ -23,3 +23,6 @@ venv/
 
 # SpaceQwen smoke-test output
 /results/flsea_spaceqwen_smoke/
+# Nautilus run: local logs; marked images duplicate results/spatial_test_seed0/marked
+/logs/
+/results/spatial_test_seed0_nautilus/marked/
