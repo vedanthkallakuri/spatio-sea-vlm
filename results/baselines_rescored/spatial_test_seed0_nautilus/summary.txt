@@ -1,0 +1,16 @@
+split=test  n=659  <answer> tag present: 0/659
+
+NUMERIC                n parsed  AbsRel  MedAE  d<1.25 Pearson | const AbsRel const d<1.25 | SI AbsRel SI d<1.25
+camera_distance      162    107    3.00   7.00    9.3%    0.07 |         0.44        37.0% |      0.79     18.7%
+distance              95     91    8.00   7.58   19.8%    0.03 |         0.59        47.4% |      1.82     16.5%
+vertical_distance     42     41   11.19   0.78    2.4%   -0.04 |         0.37        28.6% |      2.92     29.3%
+horizontal_distance   93     93    4.80   1.14   20.4%    0.12 |         0.44        54.8% |      1.29     23.7%
+width                117    117    1.35   0.21    4.3%    0.52 |         0.29        47.9% |      0.50     44.4%
+
+YES/NO                 n    acc  said yes  GT yes invalid   (chance 50%)
+behind                75  50.7%        75      38       0
+front                 75  50.7%        75      38       0
+
+AbsRel = mean |pred-gt|/gt;  MedAE = median |pred-gt| (m);  d<1.25 = % within 25% of GT;
+const = always answering the median GT of that type (a model should beat this);
+SI = scale-invariant: predictions rescaled per scene by median(gt/pred) (insensitive to GT scale).

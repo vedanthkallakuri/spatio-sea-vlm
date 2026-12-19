@@ -1,0 +1,5 @@
+split=train: 1403 images, 961 with questions, 442 skipped, 4021 questions
+questions per image: 1->132 images, 2->309 images, 3->5 images, 4->47 images, 5->30 images, 6->148 images, 7->290 images
+skip reasons: 442x 'no usable objects (none detected, or none with reliable depth)'
+questions per type: camera_distance=961, distance=520, vertical_distance=331, horizontal_distance=517, width=806, behind=443, front=443
+yes/no GT balance: behind yes=222/443, front yes=222/443

@@ -26,3 +26,12 @@ venv/
 # Nautilus run: local logs; marked images duplicate results/spatial_test_seed0/marked
 /logs/
 /results/spatial_test_seed0_nautilus/marked/
+
+# Large generated data (rebuild with spatial_qa.py / grpo_detect_poc.py)
+/results/spatial_train_seed0/marked/
+/results/spatial_val_seed0/marked/
+/results/grpo_detect_poc/images/
+/results/grpo_detect_poc/adapter/
+# Local copies of figures
+/paper_figures/
+/paper_figures.zip

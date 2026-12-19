@@ -5,3 +5,4 @@ pillow>=10.0
 numpy
 # optional, faster attention on Ampere+ GPUs (A6000/A100):
 # flash-attn>=2.6 --no-build-isolation
+peft>=0.13
