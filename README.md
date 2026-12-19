@@ -1,4 +1,4 @@
-# Teaching AI models to judge distance underwater
+# Spatio-Sea-VLM: Spatial Reasoning and Understanding Underwater for VLMs
 
 VLMs struggle at spatial reasoning and 3D spatial understanding. Underwater, this failure mode is further revealaed due to blur, caustics, light attenuation, etc. We built a set of underwater spatial understanding question answer pairs and use it to train a VLM (Qwen2.5-VL, 3B parameters) through various methods. After training, we show answers are far more accurate compared to baselines.
 
