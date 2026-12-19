@@ -1,4 +1,4 @@
 *
 !Dockerfile
 !requirements.txt
-!flsea_eval.py
+!scripts/evaluation/flsea_eval.py

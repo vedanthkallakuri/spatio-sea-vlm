@@ -41,12 +41,21 @@ Before training: 10 m · SpaceQwen: 10 m · NAUTILUS: "Far away" · **Ours (SFT)
 
 ## Running it
 
+```
+scripts/dataset/     make_splits.py, flsea_object_eval.py (Grounding DINO + SAM2), spatial_qa.py (question generation + eval)
+scripts/training/    sft_train.py, grpo_train.py
+scripts/evaluation/  flsea_eval.py (model loading / prompting / scoring), nautilus_spatial_eval.py
+splits/              train/val/test frame lists
+results/             summaries for the test set
+```
+
 You need an NVIDIA GPU, Docker and a copy of the FLSea-VI dataset. Set the dataset location at the top of
-`spatial_qa.py` and in `run_docker.sh`. Then:
+`scripts/dataset/spatial_qa.py` and in `run_docker.sh`. Then, from the repo root:
 
 ```sh
-./run_docker.sh python spatial_qa.py --split train --questions-only   # make the training questions
-./run_docker.sh python sft_train.py --questions results/spatial_train_seed0/questions.jsonl   # train
-./run_docker.sh python spatial_qa.py --questions results/spatial_test_seed0/questions.jsonl \
+./run_docker.sh python scripts/dataset/spatial_qa.py --split train --questions-only   # make the training questions
+./run_docker.sh python scripts/dataset/spatial_qa.py --split test --questions-only    # make the test questions
+./run_docker.sh python scripts/training/sft_train.py --questions results/spatial_train_seed0/questions.jsonl   # train
+./run_docker.sh python scripts/dataset/spatial_qa.py --questions results/spatial_test_seed0/questions.jsonl \
     --adapter checkpoints/sft_qwen/final --out results/spatial_test_seed0_sft   # test
 ```
